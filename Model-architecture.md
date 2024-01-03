@@ -1,6 +1,7 @@
 # Architectural overview
-![Basic models](https://github.com/kolaf/airsportslivetracking/assets/1871212/24bbe78c-046b-4815-9813-4db3ef8f7193)
-The above figure shows the main models of ASLT, and part of the flow when creating a navigation task.
+The below figure shows the main models of ASLT, and part of the flow when creating a navigation task.
+
+![Basic models](https://github.com/airsports-no/airsportslivetracking/assets/1871212/342134ca-5843-4728-874e-635087af3f8e)
 
 Not shown in the figure is a user object with  object level permissions granted to the various models where required.
 
