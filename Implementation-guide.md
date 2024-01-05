@@ -51,3 +51,10 @@ Rendering the live tracking map is handled by a React module. The [ConnectedNavi
 
 ## Closing notes
 When designing a task as it is important to  decide whether points are earned by achieving something, or if bad behaviour is penalised. For instance, crossing a gate in a precision task incurs a penalty depending on how far off in time the crossing is. However, a waypoint hunt will probably want to  award points when a waypoint is crossed. This is also the case for the poker run task. Both types are supported and the sorting direction ( i.e. is a high-scoring good or bad) is set when the user creates the navigation task.  This should at some point be modified to be controlled by the scorecard so that the user does not need to care.
+
+# Translations
+Translations are currently not implemented, so adding translations requires some extra work. Both the back-end (Django)and the front end (Django,Javascript,React) support translations.  In Django this is done by wrapping the strings to be translated in explicit calls to gettext()  as per the [documentation](https://docs.djangoproject.com/en/5.0/topics/i18n/translation/).  These marked strings will be exported to translatable files using the matemessages Django management command.
+
+Similarly, React supports translation through [react-i18next](https://react.i18next.com/). this has to go through the same process of finding the text to be translated, wrapping in appropriate function calls, and adding the is required translation files.
+
+This is a bit cumbersome to begin with, but once the work has started, adding additional strings to the translation, and additional languages should be  quite straightforward.
